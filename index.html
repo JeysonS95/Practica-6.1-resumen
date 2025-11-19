@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resumen sobre JSON y su uso</title>
+    <style>
+        body {
+            font-family: 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 40px 20px;
+            background-color: #f4f4f9;
+            color: #333;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: #fff;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        }
+        header {
+            border-bottom: 3px solid #007bff;
+            padding-bottom: 15px;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+        h1 {
+            color: #007bff;
+            font-size: 2.2em;
+            margin: 0;
+        }
+        h2 {
+            color: #555;
+            border-left: 5px solid #007bff;
+            padding-left: 10px;
+            margin-top: 30px;
+            margin-bottom: 15px;
+        }
+        .meta-info {
+            font-size: 0.9em;
+            color: #777;
+            margin-top: 10px;
+        }
+        .meta-info span {
+            display: inline-block;
+            margin-right: 15px;
+        }
+        ul, ol {
+            list-style-type: disc;
+            margin-left: 20px;
+            padding-left: 0;
+        }
+        /* Estilos para el bloque de código JSON */
+        pre {
+            background: #272822;
+            color: #f8f8f2;
+            padding: 15px;
+            border-radius: 6px;
+            overflow-x: auto;
+            font-family: 'Consolas', 'Monaco', monospace;
+            font-size: 0.95em;
+        }
+        code {
+            display: block;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>Resumen sobre JSON y su uso</h1>
+        <div class="meta-info">
+            <span>Nombre: **Jeyson Santos**</span>
+            <span>Matrícula: **100328659**</span>
+        </div>
+    </header>
+
+    <section>
+        <h2>Introducción</h2>
+        <p>
+            **JSON (JavaScript Object Notation)** es un formato ligero de intercambio de datos basado en texto, diseñado para ser fácil de leer y escribir por los humanos, así como simple de analizar y generar por las máquinas.
+        </p>
+        <p>
+            Su estructura deriva de la sintaxis de los objetos en JavaScript, pero es **independiente del lenguaje**, lo que significa que puede ser utilizado por casi cualquier lenguaje de programación moderno, como Python, Java, PHP, C#, entre otros.
+        </p>
+        <p>
+            El propósito principal de JSON es **almacenar y transmitir información estructurada** entre un cliente y un servidor, o entre distintas aplicaciones. Su simplicidad y compatibilidad lo han convertido en uno de los formatos más populares para el intercambio de datos en la web moderna, reemplazando en muchos casos al XML.
+        </p>
+        <p>
+            JSON utiliza una sintaxis basada en **pares clave-valor**, donde cada dato tiene un nombre (clave) y un valor asociado. Los valores pueden ser cadenas de texto, números, booleanos, listas (arreglos), objetos anidados o incluso nulos. Todo esto se representa mediante una estructura clara y jerárquica.
+        </p>
+    </section>
+
+    <section>
+        <h2>Características principales de JSON</h2>
+        <ul>
+            <li>**Ligero y eficiente:** Ocupa menos espacio que otros formatos como XML, lo que facilita la transmisión de datos por la red.</li>
+            <li>**Fácil de leer y escribir:** Su sintaxis es simple y parecida a la de un objeto en JavaScript.</li>
+            <li>**Independiente del lenguaje:** Puede ser usado en casi cualquier entorno de programación.</li>
+            <li>**Ideal para aplicaciones web:** Es el formato más utilizado en la comunicación entre clientes y servidores a través de APIs REST.</li>
+            <li>**Flexible y dinámico:** Permite estructuras complejas mediante la anidación de objetos y arreglos.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Usos comunes del JSON</h2>
+        <ol>
+            <li>**Intercambio de datos en APIs:** JSON es el formato estándar en la comunicación entre aplicaciones web y móviles mediante servicios REST.</li>
+            <li>**Almacenamiento de configuraciones:** Muchas aplicaciones usan archivos `.json` para guardar configuraciones y preferencias del usuario.</li>
+            <li>**Bases de datos NoSQL:** Sistemas como MongoDB almacenan los datos en estructuras JSON o similares.</li>
+            <li>**Serialización de datos:** Se usa para convertir objetos de programación en texto legible y transferible.</li>
+            <li>**Desarrollo frontend-backend:** Facilita el envío de información estructurada entre el navegador y el servidor.</li>
+        </ol>
+    </section>
+
+    <section>
+        <h2>Ejemplo de JSON</h2>
+        <p>Este ejemplo demuestra cómo JSON permite representar información estructurada sobre un estudiante y sus materias utilizando la sintaxis de pares clave-valor.</p>
+        <pre><code>
+{
+    "estudiante": {
+        "nombre": "Jeyson Santos",
+        "matricula": "100328659",
+        "carrera": "Ingeniería en Sistemas",
+        "semestre": 6,
+        "materias": [
+            { "codigo": "IS-302", "nombre": "Programación Web" },
+            { "codigo": "BD-204", "nombre": "Bases de Datos" },
+            { "codigo": "RN-210", "nombre": "Redes de Computadoras" },
+            { "codigo": "SO-201", "nombre": "Sistemas Operativos" }
+        ]
+    }
+}
+        </code></pre>
+        <p>
+            En este ejemplo, los datos del estudiante están organizados de forma clara mediante pares clave-valor. Se observa que cada materia se representa como un objeto dentro de una lista (arreglo), lo que demuestra la capacidad de JSON para manejar estructuras jerárquicas y complejas de manera sencilla.
+        </p>
+    </section>
+
+    <section>
+        <h2>Conclusión</h2>
+        <p>
+            JSON es actualmente el formato más utilizado para la transmisión de información entre sistemas, gracias a su sencillez, compatibilidad y eficiencia. Su adopción generalizada en servicios web, bases de datos y aplicaciones móviles lo convierte en una herramienta fundamental para los desarrolladores. Aunque XML aún se usa en algunos entornos empresariales, JSON se ha posicionado como el estándar dominante para el intercambio de datos en la era moderna del desarrollo de software.
+        </p>
+    </section>
+</div>
+
+</body>
+</html>
